@@ -1,0 +1,21 @@
+# 凭据（绝对不要提交）
+config.json
+
+# 运行时数据
+data.db
+*.db-journal
+monitor.log
+notify.log
+notify_err.log
+
+# 调试 / 逆向中间产物
+_probe/
+_recon/
+__pycache__/
+*.pyc
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store

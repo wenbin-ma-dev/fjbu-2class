@@ -1,0 +1,13 @@
+{
+  "token": "REPLACE_WITH_YOUR_AUTHORIZATION_TOKEN",
+  "userId": "REPLACE_WITH_STUDENT_USER_ID",
+  "schoolId": "REPLACE_WITH_SCHOOL_ID",
+  "classId": "0",
+  "rows": 50,
+  "poll_seconds": 60,
+  "push_slots": ["07:30", "11:30", "18:00"],
+  "pushplus_token": "",
+  "serverchan_key": "",
+  "smtp_user": "",
+  "smtp_pass": ""
+}
