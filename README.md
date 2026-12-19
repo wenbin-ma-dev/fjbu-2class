@@ -113,6 +113,25 @@ python push_text.py
 
 Windows 下双击 `start.bat` 一把起完，`start_silent.vbs` 无窗口运行。
 
+### PHP 版
+
+只需要 `php-curl`，无 composer：
+
+```bash
+cd php
+cp config.example.php config.php     # 填 token / userId / schoolId / classId
+php cli.php selftest                 # 校验签名算法（不需要 token）
+php cli.php list --progress=3        # 待报名活动
+```
+
+```php
+require 'CezoneClient.php';
+$client = new CezoneClient($token, $userId, $schoolId, $classId);
+$pending = $client->activityList(1, 50, 3);   // 3 = 待报名
+```
+
+详见 [php/README.md](php/README.md)。
+
 ## 目录
 
 | 文件 | 作用 |
@@ -128,6 +147,7 @@ Windows 下双击 `start.bat` 一把起完，`start_silent.vbs` 无窗口运行�
 | `probe.py` | 通用 SPA 接口取证：抓 chunk、抽端点、按关键词打分 |
 | `docs/api.md` | 接口文档：签名、字段、状态枚举 |
 | `docs/capture.md` | 如何抓一次 Authorization |
+| `php/` | **PHP 版接口客户端**（无 composer 依赖），见 [php/README.md](php/README.md) |
 
 ## 面板
 
